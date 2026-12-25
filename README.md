@@ -38,6 +38,18 @@ Three prespecified models are compared using MAE and RMSE in percentage points o
 
 No hyperparameter or model selection uses test results. The tests verify calendar alignment, release lags, fold bounds, causality under future/release perturbations, invalid inputs, reproducibility and metric calculations. These are forecasting error metrics, not investment returns. A favorable result is expected by construction on some synthetic signals and is not evidence that macroeconomic information predicts real markets.
 
+### Observed synthetic run
+
+R 4.5.2, seed 42, 81 forecasts from April 2018 through December 2024 (illustrative dates):
+
+| Model | MAE (percentage points) | RMSE (percentage points) |
+| --- | ---: | ---: |
+| Historical mean | 1.34449 | 1.71657 |
+| AR(1) | 1.21216 | 1.54193 |
+| Macro AR | 1.21445 | 1.48660 |
+
+The macro model has lower RMSE but slightly higher MAE than AR(1) on this constructed sample. One synthetic simulation is not evidence of real-world predictive value. These values were observed in the [R CI run](https://github.com/Vignesh-Govindaraj1/Timeseries-in-Finance/actions/runs/51819268415).
+
 ## Original coursework
 
 - [Project_R_File.R](Project_R_File.R): historical merging, statistical analysis, decomposition, forecasting and residual diagnostics.

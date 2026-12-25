@@ -1,0 +1,6 @@
+# Generated local analysis artifacts; tracked historical submissions stay intact.
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+/output/
